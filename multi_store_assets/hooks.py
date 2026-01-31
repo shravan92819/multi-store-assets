@@ -247,3 +247,8 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+permission_query_conditions = {
+    "Asset Request": "multi_store_assets.permissions.asset_request_permission_query",
+    "Warehouse": "multi_store_assets.permissions.warehouse_permission_query",
+	"Stock Entry": "multi_store_assets.permissions.get_permission_query_conditions"
+}
